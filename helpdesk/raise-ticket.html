@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raise a Ticket | DeskPilot IT Helpdesk</title>
+  <meta name="description" content="DeskPilot: describe an IT problem and get its category, priority, support team and a suggested first reply.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="raise">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">DP</span><span class="logo-text">DeskPilot</span></a>
+    <nav class="menu" aria-label="Main menu">
+      <a href="index.html" data-nav="home"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Overview</span></a>
+      <a href="raise-ticket.html" data-nav="raise"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg><span>Raise Ticket</span></a>
+      <a href="tickets.html" data-nav="tickets"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Tickets</span></a>
+      <a href="help.html" data-nav="help"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>Help</span></a>
+    </nav>
+    <p class="side-note">Sample project. Every ticket and name here is made up.</p>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <p class="crumb">DeskPilot <span aria-hidden="true">/</span> Raise Ticket</p>
+      <button class="mode" id="modeToggle" type="button" aria-pressed="false">Switch to dark</button>
+    </header>
+    <main id="main" class="content">
+      <h1>Raise a ticket</h1>
+      <p class="lead">Fill in your details and describe the problem. DeskPilot replies in the conversation on the right.</p>
+
+      <div class="duo">
+        <form class="panel" id="ticketForm" novalidate>
+          <h2>Your details</h2>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="off" placeholder="Example: Aarav" aria-describedby="name-error">
+            <p class="error" id="name-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="off" placeholder="Example: aarav@example.com" aria-describedby="email-error">
+            <p class="error" id="email-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="text">What&rsquo;s the problem?</label>
+            <textarea id="text" name="text" rows="5" placeholder="Example: Since this morning I can't log in to my email. It says my password expired." aria-describedby="text-error charCount"></textarea>
+            <p class="hint" id="charCount"></p>
+            <p class="error" id="text-error" role="alert" hidden></p>
+          </div>
+          <div class="samples">
+            <span class="hint">Quick fill:</span>
+            <button type="button" class="chip" data-sample="Nobody on the 3rd floor can connect to wifi">Wifi outage</button>
+            <button type="button" class="chip" data-sample="I clicked a suspicious link in an email, now my browser is acting weird">Suspicious link</button>
+            <button type="button" class="chip" data-sample="Can I get a new mouse for my desk?">New mouse</button>
+          </div>
+          <button class="btn btn-wide" id="sendButton" type="submit">Send to DeskPilot</button>
+          <p class="hint">Use sample details only. Never type a real password.</p>
+        </form>
+
+        <section class="chat chat-tall" aria-labelledby="chatTitle">
+          <header class="chat-head"><span class="dot" aria-hidden="true"></span><h2 id="chatTitle">Conversation</h2></header>
+          <div class="thread" id="thread" aria-live="polite">
+            <div class="msg msg-bot"><div class="msg-body"><p>Hi, I&rsquo;m DeskPilot. Send your ticket and I&rsquo;ll tell you its category, priority, team and a first reply.</p></div></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

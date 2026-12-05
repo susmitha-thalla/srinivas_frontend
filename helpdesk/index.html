@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview | DeskPilot IT Helpdesk</title>
+  <meta name="description" content="DeskPilot: describe an IT problem and get its category, priority, support team and a suggested first reply.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">DP</span><span class="logo-text">DeskPilot</span></a>
+    <nav class="menu" aria-label="Main menu">
+      <a href="index.html" data-nav="home"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Overview</span></a>
+      <a href="raise-ticket.html" data-nav="raise"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg><span>Raise Ticket</span></a>
+      <a href="tickets.html" data-nav="tickets"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Tickets</span></a>
+      <a href="help.html" data-nav="help"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>Help</span></a>
+    </nav>
+    <p class="side-note">Sample project. Every ticket and name here is made up.</p>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <p class="crumb">DeskPilot <span aria-hidden="true">/</span> Overview</p>
+      <button class="mode" id="modeToggle" type="button" aria-pressed="false">Switch to dark</button>
+    </header>
+    <main id="main" class="content">
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Say what&rsquo;s wrong. DeskPilot sends it to the right people.</h1>
+          <p class="lead">Write your IT problem the way you&rsquo;d tell a colleague. DeskPilot works out what kind of problem it is, how urgent it is, and which team should fix it.</p>
+          <div class="row">
+            <a class="btn" href="raise-ticket.html">Raise a ticket</a>
+            <a class="btn btn-ghost" href="tickets.html">Browse tickets</a>
+          </div>
+        </div>
+
+        <section class="chat" aria-labelledby="demoTitle">
+          <header class="chat-head"><span class="dot" aria-hidden="true"></span><h2 id="demoTitle">Ask the desk</h2></header>
+          <div class="thread" id="demoLog" aria-live="polite">
+            <div class="msg msg-bot"><div class="msg-body"><p>Type a problem below and I&rsquo;ll show how I would sort it. Try &ldquo;Nobody on the 3rd floor can connect to wifi&rdquo;.</p></div></div>
+          </div>
+          <form class="chat-input" id="demoForm" autocomplete="off">
+            <label class="sr" for="demoInput">Describe a problem</label>
+            <input type="text" id="demoInput" placeholder="Describe a problem&hellip;">
+            <button class="btn" type="submit">Preview</button>
+          </form>
+        </section>
+      </section>
+
+      <section class="strip" id="statStrip" aria-label="Ticket totals"></section>
+
+      <section class="two">
+        <div class="panel">
+          <h2>Latest tickets</h2>
+          <ul class="latest" id="latestList"></ul>
+          <a class="more" href="tickets.html">See all tickets</a>
+        </div>
+        <div class="panel">
+          <h2>How a ticket is decided</h2>
+          <ol class="flow">
+            <li><strong>You write it.</strong> Casual wording and small typos are fine.</li>
+            <li><strong>Keywords are checked.</strong> Words like &ldquo;password&rdquo; or &ldquo;vpn&rdquo; set the category. Words like &ldquo;nobody&rdquo; or &ldquo;urgent&rdquo; set the priority.</li>
+            <li><strong>You get an answer.</strong> Category, priority with its reason, team, and a first reply.</li>
+          </ol>
+          <a class="more" href="help.html">Read the full rulebook</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>
